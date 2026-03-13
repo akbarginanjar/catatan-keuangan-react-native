@@ -1,0 +1,9 @@
+{
+  "expo": {
+    "name": "Catatan Keuangan",
+    "slug": "catatan-keuangan-react-native",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light"
+  }
+}
